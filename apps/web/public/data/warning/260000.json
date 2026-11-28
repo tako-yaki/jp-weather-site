@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-11-28T09:54:00+09:00",
-  "headlineText": "北部では、高波に注意してください。",
+  "reportDatetime": "2026-11-29T02:00:00+09:00",
+  "headlineText": "北部では、土砂災害に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -17,14 +17,6 @@
           "code": "260020",
           "warnings": [
             {
-              "code": "10",
-              "status": "解除"
-            },
-            {
-              "code": "29",
-              "status": "解除"
-            },
-            {
               "code": "15",
               "status": "発表"
             },
@@ -34,6 +26,14 @@
             },
             {
               "code": "16",
+              "status": "発表"
+            },
+            {
+              "code": "10",
+              "status": "発表"
+            },
+            {
+              "code": "29",
               "status": "発表"
             }
           ]
@@ -54,10 +54,6 @@
         {
           "code": "2620100",
           "warnings": [
-            {
-              "code": "10",
-              "status": "解除"
-            },
             {
               "code": "15",
               "status": "発表"
@@ -121,6 +117,14 @@
             {
               "code": "16",
               "status": "発表"
+            },
+            {
+              "code": "10",
+              "status": "発表"
+            },
+            {
+              "code": "29",
+              "status": "発表"
             }
           ]
         },
@@ -182,10 +186,6 @@
           "code": "2621200",
           "warnings": [
             {
-              "code": "29",
-              "status": "解除"
-            },
-            {
               "code": "15",
               "status": "発表"
             },
@@ -195,6 +195,14 @@
             },
             {
               "code": "16",
+              "status": "発表"
+            },
+            {
+              "code": "10",
+              "status": "発表"
+            },
+            {
+              "code": "29",
               "status": "発表"
             }
           ]
@@ -301,10 +309,6 @@
         {
           "code": "2646300",
           "warnings": [
-            {
-              "code": "29",
-              "status": "解除"
-            },
             {
               "code": "15",
               "status": "発表"
