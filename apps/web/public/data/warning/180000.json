@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-11-29T07:08:00+09:00",
-  "headlineText": "福井県では、土砂災害に注意してください。",
+  "reportDatetime": "2026-11-29T10:39:00+09:00",
+  "headlineText": "福井県では、高波に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -12,19 +12,19 @@
               "status": "発表"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "15",
-              "status": "継続"
-            },
-            {
               "code": "10",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -37,19 +37,19 @@
               "status": "発表"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "15",
-              "status": "継続"
-            },
-            {
               "code": "10",
               "status": "継続"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -66,19 +66,19 @@
               "status": "発表"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "15",
-              "status": "継続"
-            },
-            {
               "code": "10",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -91,19 +91,19 @@
               "status": "発表"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "15",
-              "status": "継続"
-            },
-            {
               "code": "10",
               "status": "継続"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -116,11 +116,11 @@
               "status": "発表"
             },
             {
-              "code": "16",
-              "status": "発表"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -159,16 +159,16 @@
               "status": "発表"
             },
             {
-              "code": "15",
-              "status": "発表"
-            },
-            {
               "code": "10",
               "status": "解除"
             },
             {
               "code": "29",
               "status": "継続"
+            },
+            {
+              "code": "15",
+              "status": "解除"
             }
           ]
         },
@@ -180,15 +180,15 @@
               "status": "発表"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "15",
+              "code": "29",
               "status": "継続"
             },
             {
-              "code": "29",
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -201,12 +201,12 @@
               "status": "発表"
             },
             {
-              "code": "15",
-              "status": "発表"
-            },
-            {
               "code": "29",
               "status": "継続"
+            },
+            {
+              "code": "15",
+              "status": "解除"
             }
           ]
         },
@@ -218,19 +218,19 @@
               "status": "発表"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "15",
-              "status": "継続"
-            },
-            {
               "code": "10",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -243,12 +243,12 @@
               "status": "発表"
             },
             {
-              "code": "15",
-              "status": "発表"
-            },
-            {
               "code": "29",
               "status": "継続"
+            },
+            {
+              "code": "15",
+              "status": "解除"
             }
           ]
         },
@@ -260,12 +260,12 @@
               "status": "発表"
             },
             {
-              "code": "15",
-              "status": "発表"
-            },
-            {
               "code": "29",
               "status": "継続"
+            },
+            {
+              "code": "15",
+              "status": "解除"
             }
           ]
         },
@@ -277,15 +277,15 @@
               "status": "発表"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "15",
+              "code": "29",
               "status": "継続"
             },
             {
-              "code": "29",
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -298,15 +298,15 @@
               "status": "発表"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "15",
+              "code": "29",
               "status": "継続"
             },
             {
-              "code": "29",
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -319,15 +319,15 @@
               "status": "発表"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "15",
+              "code": "29",
               "status": "継続"
             },
             {
-              "code": "29",
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -340,11 +340,11 @@
               "status": "発表"
             },
             {
-              "code": "16",
-              "status": "発表"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -357,11 +357,11 @@
               "status": "発表"
             },
             {
-              "code": "16",
-              "status": "発表"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -374,11 +374,11 @@
               "status": "発表"
             },
             {
-              "code": "16",
-              "status": "発表"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "継続"
             }
           ]
