@@ -1,5 +1,5 @@
 {
-  "reportDatetime": "2026-11-29T15:06:00+09:00",
+  "reportDatetime": "2026-11-29T18:33:00+09:00",
   "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
@@ -33,10 +33,6 @@
               "status": "解除"
             },
             {
-              "code": "29",
-              "status": "発表"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
@@ -46,6 +42,10 @@
             },
             {
               "code": "14",
+              "status": "解除"
+            },
+            {
+              "code": "29",
               "status": "解除"
             }
           ]
@@ -333,11 +333,11 @@
           "code": "3140300",
           "warnings": [
             {
-              "code": "29",
-              "status": "発表"
+              "code": "14",
+              "status": "解除"
             },
             {
-              "code": "14",
+              "code": "29",
               "status": "解除"
             }
           ]
