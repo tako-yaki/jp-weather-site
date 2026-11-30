@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-11-30T10:18:00+09:00",
-  "headlineText": "注意報を解除します。",
+  "reportDatetime": "2026-11-30T14:50:00+09:00",
+  "headlineText": "天草・芦北地方では、強風に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -34,16 +34,16 @@
               "status": "解除"
             },
             {
-              "code": "15",
-              "status": "解除"
-            },
-            {
               "code": "16",
               "status": "解除"
             },
             {
               "code": "20",
               "status": "解除"
+            },
+            {
+              "code": "15",
+              "status": "発表"
             }
           ]
         },
@@ -189,12 +189,12 @@
               "status": "解除"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "解除"
+              "code": "15",
+              "status": "発表"
             }
           ]
         },
@@ -481,12 +481,12 @@
           "code": "4353100",
           "warnings": [
             {
-              "code": "15",
+              "code": "16",
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "解除"
+              "code": "15",
+              "status": "発表"
             }
           ]
         }
