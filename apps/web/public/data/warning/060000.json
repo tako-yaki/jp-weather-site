@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-01T05:06:00+09:00",
-  "headlineText": "山形県では、竜巻などの激しい突風や急な強い雨、落雷に注意してください。",
+  "reportDatetime": "2026-12-01T07:16:00+09:00",
+  "headlineText": "庄内では、暴風に警戒してください。",
   "areaTypes": [
     {
       "areas": [
@@ -42,12 +42,12 @@
               "status": "継続"
             },
             {
-              "code": "15",
+              "code": "14",
               "status": "継続"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "05",
+              "status": "発表"
             }
           ]
         },
@@ -94,12 +94,12 @@
               "status": "継続"
             },
             {
-              "code": "15",
+              "code": "14",
               "status": "継続"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "05",
+              "status": "発表"
             }
           ]
         },
@@ -119,12 +119,12 @@
               "status": "継続"
             },
             {
-              "code": "15",
+              "code": "14",
               "status": "継続"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "05",
+              "status": "発表"
             }
           ]
         },
@@ -408,12 +408,12 @@
           "code": "0642600",
           "warnings": [
             {
-              "code": "15",
+              "code": "14",
               "status": "継続"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "05",
+              "status": "発表"
             }
           ]
         },
@@ -421,12 +421,12 @@
           "code": "0642800",
           "warnings": [
             {
-              "code": "15",
+              "code": "14",
               "status": "継続"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "05",
+              "status": "発表"
             }
           ]
         },
@@ -438,12 +438,12 @@
               "status": "継続"
             },
             {
-              "code": "15",
+              "code": "14",
               "status": "継続"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "05",
+              "status": "発表"
             }
           ]
         }
