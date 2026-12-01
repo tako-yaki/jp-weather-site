@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-01T10:35:00+09:00",
-  "headlineText": "佐渡では、暴風に警戒してください。",
+  "reportDatetime": "2026-12-01T12:01:00+09:00",
+  "headlineText": "新潟県では、強風に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -95,8 +95,8 @@
               "status": "継続"
             },
             {
-              "code": "05",
-              "status": "発表"
+              "code": "15",
+              "status": "警報から注意報"
             }
           ]
         }
@@ -400,8 +400,8 @@
               "status": "継続"
             },
             {
-              "code": "05",
-              "status": "発表"
+              "code": "15",
+              "status": "警報から注意報"
             }
           ]
         },
