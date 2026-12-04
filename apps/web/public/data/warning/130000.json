@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-04T16:02:00+09:00",
-  "headlineText": "伊豆諸島北部では、強風に注意してください。",
+  "reportDatetime": "2026-12-04T20:13:00+09:00",
+  "headlineText": "伊豆諸島北部では、高波に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -16,11 +16,11 @@
           "code": "130020",
           "warnings": [
             {
-              "code": "16",
-              "status": "解除"
+              "code": "15",
+              "status": "発表"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "発表"
             }
           ]
@@ -38,10 +38,6 @@
             },
             {
               "code": "14",
-              "status": "解除"
-            },
-            {
-              "code": "16",
               "status": "解除"
             }
           ]
@@ -488,6 +484,10 @@
             {
               "code": "15",
               "status": "発表"
+            },
+            {
+              "code": "16",
+              "status": "発表"
             }
           ]
         },
@@ -495,11 +495,11 @@
           "code": "1336200",
           "warnings": [
             {
-              "code": "16",
-              "status": "解除"
+              "code": "15",
+              "status": "発表"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "発表"
             }
           ]
@@ -508,11 +508,11 @@
           "code": "1336300",
           "warnings": [
             {
-              "code": "16",
-              "status": "解除"
+              "code": "15",
+              "status": "発表"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "発表"
             }
           ]
@@ -521,11 +521,11 @@
           "code": "1336400",
           "warnings": [
             {
-              "code": "16",
-              "status": "解除"
+              "code": "15",
+              "status": "発表"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "発表"
             }
           ]
@@ -534,8 +534,7 @@
           "code": "1338100",
           "warnings": [
             {
-              "code": "16",
-              "status": "解除"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -544,10 +543,6 @@
           "warnings": [
             {
               "code": "29",
-              "status": "解除"
-            },
-            {
-              "code": "16",
               "status": "解除"
             }
           ]
@@ -562,10 +557,6 @@
             {
               "code": "14",
               "status": "解除"
-            },
-            {
-              "code": "16",
-              "status": "解除"
             }
           ]
         },
@@ -574,10 +565,6 @@
           "warnings": [
             {
               "code": "14",
-              "status": "解除"
-            },
-            {
-              "code": "16",
               "status": "解除"
             }
           ]
