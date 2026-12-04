@@ -1,5 +1,5 @@
 {
-  "reportDatetime": "2026-12-04T16:04:00+09:00",
+  "reportDatetime": "2026-12-04T22:07:00+09:00",
   "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
@@ -16,10 +16,6 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
               "code": "26",
               "status": "解除"
             },
@@ -29,6 +25,10 @@
             },
             {
               "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "解除"
             }
           ]
@@ -219,15 +219,15 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
               "code": "26",
               "status": "解除"
             },
             {
               "code": "13",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "解除"
             }
           ]
@@ -240,15 +240,15 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
               "code": "26",
               "status": "解除"
             },
             {
               "code": "13",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "解除"
             }
           ]
