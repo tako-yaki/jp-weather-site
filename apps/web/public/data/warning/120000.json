@@ -1,5 +1,5 @@
 {
-  "reportDatetime": "2026-12-05T09:52:00+09:00",
+  "reportDatetime": "2026-12-05T11:37:00+09:00",
   "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
@@ -38,12 +38,12 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "16",
+              "status": "解除"
             }
           ]
         }
@@ -95,12 +95,12 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "16",
+              "status": "解除"
             }
           ]
         },
@@ -108,8 +108,7 @@
           "code": "1220600",
           "warnings": [
             {
-              "code": "16",
-              "status": "解除"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -206,12 +205,12 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "16",
+              "status": "解除"
             }
           ]
         },
@@ -259,12 +258,12 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "16",
+              "status": "解除"
             }
           ]
         },
@@ -281,8 +280,7 @@
           "code": "1222500",
           "warnings": [
             {
-              "code": "16",
-              "status": "解除"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -290,8 +288,7 @@
           "code": "1222600",
           "warnings": [
             {
-              "code": "16",
-              "status": "解除"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -317,8 +314,7 @@
           "code": "1222900",
           "warnings": [
             {
-              "code": "16",
-              "status": "解除"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -366,12 +362,12 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "16",
+              "status": "解除"
             }
           ]
         },
@@ -422,12 +418,12 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "16",
+              "status": "解除"
             }
           ]
         },
@@ -599,12 +595,12 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "16",
+              "status": "解除"
             }
           ]
         },
@@ -612,12 +608,12 @@
           "code": "1246300",
           "warnings": [
             {
-              "code": "16",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "16",
+              "status": "解除"
             }
           ]
         }
