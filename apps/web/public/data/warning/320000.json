@@ -1,16 +1,12 @@
 {
-  "reportDatetime": "2026-12-05T21:03:00+09:00",
-  "headlineText": "島根県では、低い土地の浸水や河川の増水に注意してください。",
+  "reportDatetime": "2026-12-06T04:03:00+09:00",
+  "headlineText": "西部では、土砂災害に注意してください。",
   "areaTypes": [
     {
       "areas": [
         {
           "code": "320010",
           "warnings": [
-            {
-              "code": "29",
-              "status": "解除"
-            },
             {
               "code": "15",
               "status": "発表"
@@ -51,6 +47,10 @@
             {
               "code": "10",
               "status": "発表"
+            },
+            {
+              "code": "29",
+              "status": "発表"
             }
           ]
         },
@@ -82,10 +82,6 @@
         {
           "code": "3220100",
           "warnings": [
-            {
-              "code": "29",
-              "status": "解除"
-            },
             {
               "code": "15",
               "status": "発表"
@@ -314,6 +310,10 @@
             },
             {
               "code": "14",
+              "status": "発表"
+            },
+            {
+              "code": "29",
               "status": "発表"
             }
           ]
