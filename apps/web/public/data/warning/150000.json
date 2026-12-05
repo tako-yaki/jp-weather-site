@@ -1,5 +1,5 @@
 {
-  "reportDatetime": "2026-12-05T08:01:00+09:00",
+  "reportDatetime": "2026-12-05T10:45:00+09:00",
   "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
@@ -20,11 +20,11 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "解除"
             }
           ]
@@ -67,11 +67,11 @@
           "code": "150040",
           "warnings": [
             {
-              "code": "16",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "解除"
             }
           ]
@@ -144,10 +144,6 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "解除"
-            },
-            {
               "code": "15",
               "status": "解除"
             }
@@ -201,11 +197,11 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "解除"
             }
           ]
@@ -292,11 +288,11 @@
           "code": "1522400",
           "warnings": [
             {
-              "code": "16",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "解除"
             }
           ]
@@ -331,10 +327,6 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "解除"
-            },
-            {
               "code": "15",
               "status": "解除"
             }
@@ -345,10 +337,6 @@
           "warnings": [
             {
               "code": "14",
-              "status": "解除"
-            },
-            {
-              "code": "16",
               "status": "解除"
             },
             {
@@ -449,11 +437,11 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
+              "code": "16",
               "status": "解除"
             }
           ]
