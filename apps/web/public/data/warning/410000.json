@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-06T13:51:00+09:00",
-  "headlineText": "佐賀県では、土砂災害に厳重に警戒してください。",
+  "reportDatetime": "2026-12-06T14:12:00+09:00",
+  "headlineText": "佐賀県では、低い土地の浸水や河川の増水に警戒してください。",
   "areaTypes": [
     {
       "areas": [
@@ -12,15 +12,15 @@
               "status": "発表"
             },
             {
-              "code": "03",
-              "status": "危険警報から警報"
-            },
-            {
               "code": "15",
               "status": "継続"
             },
             {
               "code": "49",
+              "status": "継続"
+            },
+            {
+              "code": "03",
               "status": "継続"
             }
           ]
@@ -37,16 +37,16 @@
               "status": "発表"
             },
             {
-              "code": "03",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "継続"
             },
             {
               "code": "49",
               "status": "発表"
+            },
+            {
+              "code": "03",
+              "status": "継続"
             }
           ]
         }
@@ -62,15 +62,15 @@
               "status": "発表"
             },
             {
-              "code": "03",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "継続"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "03",
               "status": "継続"
             }
           ]
@@ -87,16 +87,16 @@
               "status": "発表"
             },
             {
-              "code": "03",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "継続"
             },
             {
               "code": "49",
               "status": "発表"
+            },
+            {
+              "code": "03",
+              "status": "継続"
             }
           ]
         },
@@ -108,15 +108,15 @@
               "status": "発表"
             },
             {
-              "code": "03",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "03",
               "status": "継続"
             }
           ]
@@ -129,15 +129,15 @@
               "status": "発表"
             },
             {
-              "code": "03",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "03",
               "status": "継続"
             }
           ]
@@ -150,15 +150,15 @@
               "status": "発表"
             },
             {
-              "code": "03",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "03",
               "status": "継続"
             }
           ]
@@ -171,15 +171,15 @@
               "status": "発表"
             },
             {
-              "code": "03",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "03",
               "status": "継続"
             }
           ]
@@ -192,15 +192,15 @@
               "status": "発表"
             },
             {
-              "code": "03",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "継続"
             },
             {
               "code": "49",
+              "status": "継続"
+            },
+            {
+              "code": "03",
               "status": "継続"
             }
           ]
@@ -213,15 +213,15 @@
               "status": "発表"
             },
             {
-              "code": "10",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "継続"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "10",
               "status": "継続"
             }
           ]
@@ -234,15 +234,15 @@
               "status": "発表"
             },
             {
-              "code": "03",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
             {
               "code": "49",
+              "status": "継続"
+            },
+            {
+              "code": "03",
               "status": "継続"
             }
           ]
@@ -255,15 +255,15 @@
               "status": "発表"
             },
             {
-              "code": "10",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "10",
               "status": "継続"
             }
           ]
@@ -276,15 +276,15 @@
               "status": "発表"
             },
             {
-              "code": "10",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "10",
               "status": "継続"
             }
           ]
@@ -297,15 +297,15 @@
               "status": "発表"
             },
             {
-              "code": "10",
-              "status": "危険警報から注意報"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "10",
               "status": "継続"
             }
           ]
@@ -318,15 +318,15 @@
               "status": "発表"
             },
             {
-              "code": "10",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "10",
               "status": "継続"
             }
           ]
@@ -339,15 +339,15 @@
               "status": "発表"
             },
             {
-              "code": "10",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "10",
               "status": "継続"
             }
           ]
@@ -364,16 +364,16 @@
               "status": "発表"
             },
             {
-              "code": "10",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "継続"
             },
             {
               "code": "29",
               "status": "継続"
+            },
+            {
+              "code": "03",
+              "status": "発表"
             }
           ]
         },
@@ -385,15 +385,15 @@
               "status": "発表"
             },
             {
-              "code": "03",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
             {
               "code": "09",
+              "status": "継続"
+            },
+            {
+              "code": "03",
               "status": "継続"
             }
           ]
@@ -406,15 +406,15 @@
               "status": "発表"
             },
             {
-              "code": "10",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "10",
               "status": "継続"
             }
           ]
@@ -427,15 +427,15 @@
               "status": "発表"
             },
             {
-              "code": "10",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "解除"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "10",
               "status": "継続"
             }
           ]
@@ -448,15 +448,15 @@
               "status": "発表"
             },
             {
-              "code": "03",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "継続"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "03",
               "status": "継続"
             }
           ]
@@ -469,15 +469,15 @@
               "status": "発表"
             },
             {
-              "code": "10",
-              "status": "継続"
-            },
-            {
               "code": "15",
               "status": "継続"
             },
             {
               "code": "29",
+              "status": "継続"
+            },
+            {
+              "code": "10",
               "status": "継続"
             }
           ]
