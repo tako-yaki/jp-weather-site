@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-06T20:29:00+09:00",
-  "headlineText": "注意報を解除します。",
+  "reportDatetime": "2026-12-07T04:17:00+09:00",
+  "headlineText": "上越では、土砂災害に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -30,15 +30,15 @@
           "code": "150030",
           "warnings": [
             {
-              "code": "29",
-              "status": "継続"
-            },
-            {
               "code": "14",
               "status": "解除"
             },
             {
               "code": "20",
+              "status": "継続"
+            },
+            {
+              "code": "29",
               "status": "継続"
             }
           ]
@@ -159,15 +159,15 @@
           "code": "1521600",
           "warnings": [
             {
-              "code": "29",
-              "status": "継続"
-            },
-            {
               "code": "14",
               "status": "解除"
             },
             {
               "code": "20",
+              "status": "継続"
+            },
+            {
+              "code": "29",
               "status": "継続"
             }
           ]
@@ -176,16 +176,16 @@
           "code": "1521700",
           "warnings": [
             {
-              "code": "29",
-              "status": "発表"
-            },
-            {
               "code": "14",
               "status": "解除"
             },
             {
               "code": "20",
               "status": "継続"
+            },
+            {
+              "code": "29",
+              "status": "解除"
             }
           ]
         },
@@ -202,15 +202,15 @@
           "code": "1522200",
           "warnings": [
             {
-              "code": "29",
-              "status": "継続"
-            },
-            {
               "code": "14",
               "status": "解除"
             },
             {
               "code": "20",
+              "status": "継続"
+            },
+            {
+              "code": "29",
               "status": "継続"
             }
           ]
