@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-08T06:43:00+09:00",
-  "headlineText": "注意報を解除します。",
+  "reportDatetime": "2026-12-08T16:08:00+09:00",
+  "headlineText": "伊豆諸島南部では、竜巻などの激しい突風や急な強い雨、落雷に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -17,15 +17,11 @@
           "warnings": [
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "14",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         },
@@ -37,20 +33,20 @@
               "status": "解除"
             },
             {
+              "code": "29",
+              "status": "解除"
+            },
+            {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "14",
               "status": "継続"
             },
             {
-              "code": "29",
-              "status": "解除"
+              "code": "14",
+              "status": "発表"
             }
           ]
         },
@@ -494,16 +490,8 @@
           "code": "1336100",
           "warnings": [
             {
-              "code": "15",
-              "status": "発表"
-            },
-            {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -512,15 +500,11 @@
           "warnings": [
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "14",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         },
@@ -529,15 +513,11 @@
           "warnings": [
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "14",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         },
@@ -546,15 +526,11 @@
           "warnings": [
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "14",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         },
@@ -562,20 +538,16 @@
           "code": "1338100",
           "warnings": [
             {
+              "code": "29",
+              "status": "解除"
+            },
+            {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "14",
-              "status": "発表"
-            },
-            {
-              "code": "29",
-              "status": "解除"
+              "status": "継続"
             }
           ]
         },
@@ -583,20 +555,16 @@
           "code": "1338200",
           "warnings": [
             {
+              "code": "29",
+              "status": "解除"
+            },
+            {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "14",
-              "status": "発表"
-            },
-            {
-              "code": "29",
-              "status": "解除"
+              "status": "継続"
             }
           ]
         },
@@ -609,15 +577,15 @@
             },
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "継続"
+              "status": "発表"
             }
           ]
         },
@@ -626,15 +594,15 @@
           "warnings": [
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "継続"
+              "status": "発表"
             }
           ]
         },

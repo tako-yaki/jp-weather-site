@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-07T15:57:00+09:00",
-  "headlineText": "渡島、檜山地方では、電線等への着雪に注意してください。",
+  "reportDatetime": "2026-12-08T19:39:00+09:00",
+  "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
       "areas": [
@@ -12,16 +12,12 @@
               "status": "解除"
             },
             {
-              "code": "15",
-              "status": "発表"
+              "code": "26",
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -34,6 +30,10 @@
             },
             {
               "code": "26",
+              "status": "解除"
+            },
+            {
+              "code": "15",
               "status": "発表"
             }
           ]
@@ -46,16 +46,12 @@
           "code": "0120200",
           "warnings": [
             {
-              "code": "15",
-              "status": "発表"
+              "code": "26",
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -63,16 +59,12 @@
           "code": "0123600",
           "warnings": [
             {
-              "code": "15",
-              "status": "発表"
+              "code": "26",
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -80,12 +72,8 @@
           "code": "0133100",
           "warnings": [
             {
-              "code": "15",
-              "status": "発表"
-            },
-            {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -93,12 +81,8 @@
           "code": "0133200",
           "warnings": [
             {
-              "code": "15",
-              "status": "発表"
-            },
-            {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -106,12 +90,8 @@
           "code": "0133300",
           "warnings": [
             {
-              "code": "15",
-              "status": "発表"
-            },
-            {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -119,12 +99,8 @@
           "code": "0133400",
           "warnings": [
             {
-              "code": "15",
-              "status": "発表"
-            },
-            {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -132,12 +108,8 @@
           "code": "0133700",
           "warnings": [
             {
-              "code": "15",
-              "status": "発表"
-            },
-            {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -145,16 +117,12 @@
           "code": "0134300",
           "warnings": [
             {
-              "code": "15",
-              "status": "発表"
+              "code": "26",
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -162,16 +130,12 @@
           "code": "0134500",
           "warnings": [
             {
-              "code": "15",
-              "status": "発表"
+              "code": "26",
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -184,7 +148,7 @@
             },
             {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -193,7 +157,7 @@
           "warnings": [
             {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -202,7 +166,7 @@
           "warnings": [
             {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -211,7 +175,7 @@
           "warnings": [
             {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -224,7 +188,7 @@
             },
             {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -233,7 +197,7 @@
           "warnings": [
             {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -242,7 +206,7 @@
           "warnings": [
             {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -250,7 +214,8 @@
           "code": "0136700",
           "warnings": [
             {
-              "status": "発表警報・注意報はなし"
+              "code": "15",
+              "status": "発表"
             }
           ]
         },
@@ -259,7 +224,7 @@
           "warnings": [
             {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -268,7 +233,7 @@
           "warnings": [
             {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         }
