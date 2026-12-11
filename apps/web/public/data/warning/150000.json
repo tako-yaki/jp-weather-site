@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-11T10:29:00+09:00",
-  "headlineText": "注意報を解除します。",
+  "reportDatetime": "2026-12-12T02:41:00+09:00",
+  "headlineText": "佐渡では、強風に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -30,7 +30,7 @@
             },
             {
               "code": "29",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         },
@@ -38,16 +38,16 @@
           "code": "150040",
           "warnings": [
             {
-              "code": "15",
-              "status": "解除"
-            },
-            {
               "code": "16",
               "status": "解除"
             },
             {
               "code": "14",
               "status": "解除"
+            },
+            {
+              "code": "15",
+              "status": "発表"
             }
           ]
         }
@@ -153,7 +153,7 @@
             },
             {
               "code": "29",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         },
@@ -182,7 +182,7 @@
             },
             {
               "code": "29",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -198,16 +198,16 @@
           "code": "1522400",
           "warnings": [
             {
-              "code": "15",
-              "status": "解除"
-            },
-            {
               "code": "16",
               "status": "解除"
             },
             {
               "code": "14",
               "status": "解除"
+            },
+            {
+              "code": "15",
+              "status": "発表"
             }
           ]
         },

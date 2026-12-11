@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-11T09:54:00+09:00",
-  "headlineText": "宮古島地方では、強風に注意してください。",
+  "reportDatetime": "2026-12-11T21:04:00+09:00",
+  "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
       "areas": [
@@ -29,7 +29,7 @@
             },
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         }
@@ -58,7 +58,7 @@
             },
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -79,7 +79,7 @@
             },
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         }
