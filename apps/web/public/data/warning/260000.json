@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-11T20:21:00+09:00",
-  "headlineText": "京都府では、濃霧による視程障害に注意してください。",
+  "reportDatetime": "2026-12-12T16:03:00+09:00",
+  "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
       "areas": [
@@ -17,7 +17,7 @@
             },
             {
               "code": "20",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -33,16 +33,16 @@
               "status": "解除"
             },
             {
-              "code": "15",
-              "status": "解除"
-            },
-            {
               "code": "16",
-              "status": "解除"
+              "status": "発表"
             },
             {
               "code": "20",
-              "status": "発表"
+              "status": "解除"
+            },
+            {
+              "code": "15",
+              "status": "解除"
             }
           ]
         }
@@ -75,12 +75,12 @@
               "status": "解除"
             },
             {
-              "code": "15",
+              "code": "20",
               "status": "解除"
             },
             {
-              "code": "20",
-              "status": "発表"
+              "code": "15",
+              "status": "解除"
             }
           ]
         },
@@ -96,16 +96,16 @@
               "status": "解除"
             },
             {
-              "code": "15",
-              "status": "解除"
-            },
-            {
               "code": "16",
-              "status": "解除"
+              "status": "発表"
             },
             {
               "code": "20",
-              "status": "発表"
+              "status": "解除"
+            },
+            {
+              "code": "15",
+              "status": "解除"
             }
           ]
         },
@@ -117,12 +117,12 @@
               "status": "解除"
             },
             {
-              "code": "15",
+              "code": "20",
               "status": "解除"
             },
             {
-              "code": "20",
-              "status": "発表"
+              "code": "15",
+              "status": "解除"
             }
           ]
         },
@@ -147,11 +147,11 @@
               "status": "解除"
             },
             {
-              "code": "15",
-              "status": "解除"
+              "code": "16",
+              "status": "発表"
             },
             {
-              "code": "16",
+              "code": "15",
               "status": "解除"
             }
           ]
@@ -165,7 +165,7 @@
             },
             {
               "code": "20",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -224,11 +224,11 @@
               "status": "解除"
             },
             {
-              "code": "15",
-              "status": "解除"
+              "code": "16",
+              "status": "発表"
             },
             {
-              "code": "16",
+              "code": "15",
               "status": "解除"
             }
           ]
@@ -242,7 +242,7 @@
             },
             {
               "code": "20",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -329,7 +329,7 @@
             },
             {
               "code": "20",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -341,11 +341,11 @@
               "status": "解除"
             },
             {
-              "code": "15",
-              "status": "解除"
+              "code": "16",
+              "status": "発表"
             },
             {
-              "code": "16",
+              "code": "15",
               "status": "解除"
             }
           ]
