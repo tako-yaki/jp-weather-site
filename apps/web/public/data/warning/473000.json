@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-18T01:27:00+09:00",
-  "headlineText": "宮古島地方では、急な強い雨や落雷に注意してください。",
+  "reportDatetime": "2026-12-18T10:11:00+09:00",
+  "headlineText": "宮古島地方では、高波に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -24,12 +24,12 @@
               "status": "解除"
             },
             {
-              "code": "16",
+              "code": "14",
               "status": "発表"
             },
             {
-              "code": "14",
-              "status": "発表"
+              "code": "16",
+              "status": "継続"
             }
           ]
         }
@@ -53,12 +53,12 @@
               "status": "解除"
             },
             {
-              "code": "16",
+              "code": "14",
               "status": "発表"
             },
             {
-              "code": "14",
-              "status": "発表"
+              "code": "16",
+              "status": "継続"
             }
           ]
         },
@@ -74,12 +74,12 @@
               "status": "解除"
             },
             {
-              "code": "16",
+              "code": "14",
               "status": "発表"
             },
             {
-              "code": "14",
-              "status": "発表"
+              "code": "16",
+              "status": "継続"
             }
           ]
         }
