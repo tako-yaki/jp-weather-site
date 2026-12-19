@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-18T21:27:00+09:00",
-  "headlineText": "宗谷地方では、なだれや着氷に注意してください。",
+  "reportDatetime": "2026-12-19T09:29:00+09:00",
+  "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
       "areas": [
@@ -24,16 +24,16 @@
               "status": "発表"
             },
             {
-              "code": "12",
-              "status": "発表"
-            },
-            {
               "code": "22",
               "status": "発表"
             },
             {
               "code": "25",
               "status": "発表"
+            },
+            {
+              "code": "12",
+              "status": "解除"
             }
           ]
         }
@@ -91,16 +91,16 @@
               "status": "継続"
             },
             {
-              "code": "12",
-              "status": "発表"
-            },
-            {
               "code": "22",
               "status": "発表"
             },
             {
               "code": "25",
               "status": "発表"
+            },
+            {
+              "code": "12",
+              "status": "解除"
             }
           ]
         },
@@ -112,12 +112,12 @@
               "status": "継続"
             },
             {
-              "code": "12",
+              "code": "22",
               "status": "発表"
             },
             {
-              "code": "22",
-              "status": "発表"
+              "code": "12",
+              "status": "解除"
             }
           ]
         },
@@ -133,16 +133,16 @@
               "status": "継続"
             },
             {
-              "code": "12",
-              "status": "発表"
-            },
-            {
               "code": "22",
               "status": "発表"
             },
             {
               "code": "25",
               "status": "発表"
+            },
+            {
+              "code": "12",
+              "status": "解除"
             }
           ]
         },
