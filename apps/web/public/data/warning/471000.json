@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-19T15:37:00+09:00",
-  "headlineText": "沖縄本島地方では、強風に注意してください。",
+  "reportDatetime": "2026-12-20T00:31:00+09:00",
+  "headlineText": "本島北部では、土砂災害に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -29,10 +29,6 @@
           "code": "471020",
           "warnings": [
             {
-              "code": "29",
-              "status": "解除"
-            },
-            {
               "code": "14",
               "status": "継続"
             },
@@ -42,6 +38,10 @@
             },
             {
               "code": "15",
+              "status": "発表"
+            },
+            {
+              "code": "29",
               "status": "発表"
             }
           ]
@@ -125,10 +125,6 @@
         {
           "code": "4720900",
           "warnings": [
-            {
-              "code": "29",
-              "status": "解除"
-            },
             {
               "code": "14",
               "status": "継続"
@@ -240,10 +236,6 @@
           "code": "4730100",
           "warnings": [
             {
-              "code": "29",
-              "status": "解除"
-            },
-            {
               "code": "14",
               "status": "継続"
             },
@@ -261,10 +253,6 @@
           "code": "4730200",
           "warnings": [
             {
-              "code": "29",
-              "status": "解除"
-            },
-            {
               "code": "14",
               "status": "継続"
             },
@@ -281,10 +269,6 @@
         {
           "code": "4730300",
           "warnings": [
-            {
-              "code": "29",
-              "status": "解除"
-            },
             {
               "code": "14",
               "status": "継続"
@@ -618,6 +602,10 @@
             },
             {
               "code": "15",
+              "status": "発表"
+            },
+            {
+              "code": "29",
               "status": "発表"
             }
           ]
