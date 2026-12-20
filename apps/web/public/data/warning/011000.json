@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-19T21:44:00+09:00",
-  "headlineText": "宗谷地方では、風雪に注意してください。",
+  "reportDatetime": "2026-12-20T10:02:00+09:00",
+  "headlineText": "宗谷地方では、高波に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -16,10 +16,6 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
               "code": "22",
               "status": "発表"
             },
@@ -33,7 +29,11 @@
             },
             {
               "code": "13",
-              "status": "警報から注意報"
+              "status": "解除"
+            },
+            {
+              "code": "16",
+              "status": "継続"
             }
           ]
         }
@@ -45,16 +45,16 @@
           "code": "0121400",
           "warnings": [
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
               "code": "25",
               "status": "発表"
             },
             {
               "code": "13",
-              "status": "警報から注意報"
+              "status": "解除"
+            },
+            {
+              "code": "16",
+              "status": "継続"
             }
           ]
         },
@@ -66,15 +66,15 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
               "code": "25",
               "status": "発表"
             },
             {
               "code": "13",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -82,10 +82,6 @@
         {
           "code": "0151200",
           "warnings": [
-            {
-              "code": "16",
-              "status": "発表"
-            },
             {
               "code": "22",
               "status": "発表"
@@ -100,6 +96,10 @@
             },
             {
               "code": "13",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -114,20 +114,12 @@
             {
               "code": "12",
               "status": "解除"
-            },
-            {
-              "code": "13",
-              "status": "解除"
             }
           ]
         },
         {
           "code": "0151400",
           "warnings": [
-            {
-              "code": "16",
-              "status": "発表"
-            },
             {
               "code": "22",
               "status": "発表"
@@ -142,6 +134,10 @@
             },
             {
               "code": "13",
+              "status": "解除"
+            },
+            {
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -158,11 +154,11 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             },
             {
-              "code": "13",
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -171,11 +167,11 @@
           "code": "0151700",
           "warnings": [
             {
-              "code": "16",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             },
             {
-              "code": "13",
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -184,11 +180,11 @@
           "code": "0151800",
           "warnings": [
             {
-              "code": "16",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             },
             {
-              "code": "13",
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -197,11 +193,11 @@
           "code": "0151900",
           "warnings": [
             {
-              "code": "16",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             },
             {
-              "code": "13",
+              "code": "16",
               "status": "継続"
             }
           ]
@@ -214,11 +210,11 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             },
             {
-              "code": "13",
+              "code": "16",
               "status": "継続"
             }
           ]
