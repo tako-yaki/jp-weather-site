@@ -1,7 +1,7 @@
 [
   {
     "publishingOffice": "奈良地方気象台",
-    "reportDatetime": "2026-12-21T05:00:00+09:00",
+    "reportDatetime": "2026-12-21T07:00:00+09:00",
     "timeSeries": [
       {
         "timeDefines": [
@@ -33,11 +33,11 @@
               "code": "290020"
             },
             "weatherCodes": [
-              "206",
+              "211",
               "100"
             ],
             "weathers": [
-              "くもり　後　晴れ　明け方　まで　雨か雪",
+              "くもり　夕方　から　晴れ",
               "晴れ"
             ],
             "winds": [
