@@ -1,5 +1,5 @@
 {
-  "reportDatetime": "2026-12-21T10:11:00+09:00",
+  "reportDatetime": "2026-12-21T16:09:00+09:00",
   "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
@@ -38,15 +38,15 @@
               "status": "解除"
             },
             {
+              "code": "14",
+              "status": "解除"
+            },
+            {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "14",
               "status": "解除"
             }
           ]
@@ -98,15 +98,15 @@
           "code": "3820400",
           "warnings": [
             {
+              "code": "14",
+              "status": "解除"
+            },
+            {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "14",
               "status": "解除"
             }
           ]
@@ -133,15 +133,15 @@
           "code": "3820700",
           "warnings": [
             {
+              "code": "14",
+              "status": "解除"
+            },
+            {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "14",
               "status": "解除"
             }
           ]
@@ -235,15 +235,15 @@
           "code": "3844200",
           "warnings": [
             {
+              "code": "14",
+              "status": "解除"
+            },
+            {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
-            },
-            {
-              "code": "14",
               "status": "解除"
             }
           ]
