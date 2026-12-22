@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-22T02:01:00+09:00",
-  "headlineText": "北中部では、濃霧による視程障害に注意してください。",
+  "reportDatetime": "2026-12-22T09:49:00+09:00",
+  "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
       "areas": [
@@ -13,7 +13,7 @@
             },
             {
               "code": "20",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -113,7 +113,7 @@
           "warnings": [
             {
               "code": "20",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -198,7 +198,7 @@
           "warnings": [
             {
               "code": "20",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
