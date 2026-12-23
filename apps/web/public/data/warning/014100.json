@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-23T15:18:00+09:00",
-  "headlineText": "根室、釧路地方では、濃霧による視程障害に注意してください。",
+  "reportDatetime": "2026-12-24T07:13:00+09:00",
+  "headlineText": "根室地方では、強風に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -12,15 +12,15 @@
               "status": "解除"
             },
             {
-              "code": "15",
-              "status": "解除"
-            },
-            {
               "code": "16",
               "status": "解除"
             },
             {
               "code": "20",
+              "status": "発表"
+            },
+            {
+              "code": "15",
               "status": "発表"
             }
           ]
@@ -90,10 +90,6 @@
           "warnings": [
             {
               "code": "29",
-              "status": "解除"
-            },
-            {
-              "code": "15",
               "status": "解除"
             },
             {
@@ -197,10 +193,6 @@
               "status": "解除"
             },
             {
-              "code": "15",
-              "status": "解除"
-            },
-            {
               "code": "20",
               "status": "発表"
             }
@@ -209,10 +201,6 @@
         {
           "code": "0169200",
           "warnings": [
-            {
-              "code": "15",
-              "status": "解除"
-            },
             {
               "code": "20",
               "status": "発表"
@@ -223,10 +211,6 @@
           "code": "0169300",
           "warnings": [
             {
-              "code": "15",
-              "status": "解除"
-            },
-            {
               "code": "20",
               "status": "発表"
             }
@@ -236,15 +220,15 @@
           "code": "0169400",
           "warnings": [
             {
-              "code": "15",
-              "status": "解除"
-            },
-            {
               "code": "16",
               "status": "解除"
             },
             {
               "code": "20",
+              "status": "発表"
+            },
+            {
+              "code": "15",
               "status": "発表"
             }
           ]
