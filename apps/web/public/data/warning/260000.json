@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-26T01:22:00+09:00",
-  "headlineText": "北部では、高波に警戒してください。",
+  "reportDatetime": "2026-12-26T04:25:00+09:00",
+  "headlineText": "京都府では、大雪に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -17,6 +17,10 @@
             },
             {
               "code": "14",
+              "status": "発表"
+            },
+            {
+              "code": "12",
               "status": "発表"
             }
           ]
@@ -37,11 +41,19 @@
               "status": "継続"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "07",
+              "status": "発表"
             },
             {
-              "code": "07",
+              "code": "13",
+              "status": "発表"
+            },
+            {
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "12",
               "status": "発表"
             }
           ]
@@ -64,6 +76,10 @@
             {
               "code": "14",
               "status": "発表"
+            },
+            {
+              "code": "12",
+              "status": "発表"
             }
           ]
         },
@@ -83,8 +99,16 @@
               "status": "継続"
             },
             {
+              "code": "13",
+              "status": "発表"
+            },
+            {
               "code": "15",
-              "status": "継続"
+              "status": "解除"
+            },
+            {
+              "code": "12",
+              "status": "発表"
             }
           ]
         },
@@ -104,11 +128,19 @@
               "status": "継続"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "07",
+              "status": "発表"
             },
             {
-              "code": "07",
+              "code": "13",
+              "status": "発表"
+            },
+            {
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "12",
               "status": "発表"
             }
           ]
@@ -125,8 +157,16 @@
               "status": "継続"
             },
             {
+              "code": "13",
+              "status": "発表"
+            },
+            {
               "code": "15",
-              "status": "継続"
+              "status": "解除"
+            },
+            {
+              "code": "12",
+              "status": "発表"
             }
           ]
         },
@@ -155,11 +195,19 @@
               "status": "継続"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "07",
+              "status": "発表"
             },
             {
-              "code": "07",
+              "code": "13",
+              "status": "発表"
+            },
+            {
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "12",
               "status": "発表"
             }
           ]
@@ -232,11 +280,19 @@
               "status": "継続"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "07",
+              "status": "発表"
             },
             {
-              "code": "07",
+              "code": "13",
+              "status": "発表"
+            },
+            {
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "12",
               "status": "発表"
             }
           ]
@@ -250,6 +306,10 @@
             },
             {
               "code": "14",
+              "status": "発表"
+            },
+            {
+              "code": "12",
               "status": "発表"
             }
           ]
@@ -338,6 +398,10 @@
             {
               "code": "14",
               "status": "発表"
+            },
+            {
+              "code": "12",
+              "status": "発表"
             }
           ]
         },
@@ -353,11 +417,19 @@
               "status": "継続"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "07",
+              "status": "発表"
             },
             {
-              "code": "07",
+              "code": "13",
+              "status": "発表"
+            },
+            {
+              "code": "15",
+              "status": "解除"
+            },
+            {
+              "code": "12",
               "status": "発表"
             }
           ]
@@ -378,8 +450,16 @@
               "status": "継続"
             },
             {
+              "code": "13",
+              "status": "発表"
+            },
+            {
               "code": "15",
-              "status": "継続"
+              "status": "解除"
+            },
+            {
+              "code": "12",
+              "status": "発表"
             }
           ]
         }
