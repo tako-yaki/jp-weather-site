@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-26T04:57:00+09:00",
-  "headlineText": "飛騨地方では、電線等への着雪に注意してください。",
+  "reportDatetime": "2026-12-26T16:34:00+09:00",
+  "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
       "areas": [
@@ -14,10 +14,6 @@
             {
               "code": "10",
               "status": "解除"
-            },
-            {
-              "code": "14",
-              "status": "解除"
             }
           ]
         },
@@ -30,15 +26,11 @@
             },
             {
               "code": "12",
-              "status": "発表"
-            },
-            {
-              "code": "14",
               "status": "解除"
             },
             {
               "code": "26",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }
@@ -66,8 +58,7 @@
           "code": "2120300",
           "warnings": [
             {
-              "code": "14",
-              "status": "解除"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -83,8 +74,7 @@
           "code": "2120500",
           "warnings": [
             {
-              "code": "14",
-              "status": "解除"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -166,8 +156,7 @@
           "code": "2121500",
           "warnings": [
             {
-              "code": "14",
-              "status": "解除"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -184,15 +173,11 @@
           "warnings": [
             {
               "code": "12",
-              "status": "発表"
-            },
-            {
-              "code": "14",
               "status": "解除"
             },
             {
               "code": "26",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -200,8 +185,7 @@
           "code": "2121800",
           "warnings": [
             {
-              "code": "14",
-              "status": "解除"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -209,8 +193,7 @@
           "code": "2121900",
           "warnings": [
             {
-              "code": "14",
-              "status": "解除"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -299,8 +282,7 @@
           "code": "2140100",
           "warnings": [
             {
-              "code": "14",
-              "status": "解除"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -397,15 +379,11 @@
           "warnings": [
             {
               "code": "12",
-              "status": "発表"
-            },
-            {
-              "code": "14",
               "status": "解除"
             },
             {
               "code": "26",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }
