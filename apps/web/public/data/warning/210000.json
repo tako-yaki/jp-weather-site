@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-26T16:34:00+09:00",
-  "headlineText": "注意報を解除します。",
+  "reportDatetime": "2026-12-26T21:25:00+09:00",
+  "headlineText": "岐阜県では、落雷や電線等への着雪に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -14,6 +14,18 @@
             {
               "code": "10",
               "status": "解除"
+            },
+            {
+              "code": "12",
+              "status": "発表"
+            },
+            {
+              "code": "14",
+              "status": "発表"
+            },
+            {
+              "code": "26",
+              "status": "発表"
             }
           ]
         },
@@ -26,11 +38,15 @@
             },
             {
               "code": "12",
-              "status": "解除"
+              "status": "発表"
+            },
+            {
+              "code": "14",
+              "status": "発表"
             },
             {
               "code": "26",
-              "status": "解除"
+              "status": "発表"
             }
           ]
         }
@@ -50,7 +66,8 @@
           "code": "2120200",
           "warnings": [
             {
-              "status": "発表警報・注意報はなし"
+              "code": "14",
+              "status": "発表"
             }
           ]
         },
@@ -58,7 +75,16 @@
           "code": "2120300",
           "warnings": [
             {
-              "status": "発表警報・注意報はなし"
+              "code": "12",
+              "status": "発表"
+            },
+            {
+              "code": "14",
+              "status": "発表"
+            },
+            {
+              "code": "26",
+              "status": "発表"
             }
           ]
         },
@@ -74,7 +100,16 @@
           "code": "2120500",
           "warnings": [
             {
-              "status": "発表警報・注意報はなし"
+              "code": "12",
+              "status": "発表"
+            },
+            {
+              "code": "14",
+              "status": "発表"
+            },
+            {
+              "code": "26",
+              "status": "発表"
             }
           ]
         },
@@ -156,7 +191,8 @@
           "code": "2121500",
           "warnings": [
             {
-              "status": "発表警報・注意報はなし"
+              "code": "14",
+              "status": "発表"
             }
           ]
         },
@@ -173,11 +209,15 @@
           "warnings": [
             {
               "code": "12",
-              "status": "解除"
+              "status": "発表"
+            },
+            {
+              "code": "14",
+              "status": "発表"
             },
             {
               "code": "26",
-              "status": "解除"
+              "status": "発表"
             }
           ]
         },
@@ -185,7 +225,16 @@
           "code": "2121800",
           "warnings": [
             {
-              "status": "発表警報・注意報はなし"
+              "code": "12",
+              "status": "発表"
+            },
+            {
+              "code": "14",
+              "status": "発表"
+            },
+            {
+              "code": "26",
+              "status": "発表"
             }
           ]
         },
@@ -193,7 +242,16 @@
           "code": "2121900",
           "warnings": [
             {
-              "status": "発表警報・注意報はなし"
+              "code": "12",
+              "status": "発表"
+            },
+            {
+              "code": "14",
+              "status": "発表"
+            },
+            {
+              "code": "26",
+              "status": "発表"
             }
           ]
         },
@@ -250,7 +308,8 @@
           "code": "2136200",
           "warnings": [
             {
-              "status": "発表警報・注意報はなし"
+              "code": "14",
+              "status": "発表"
             }
           ]
         },
@@ -282,7 +341,16 @@
           "code": "2140100",
           "warnings": [
             {
-              "status": "発表警報・注意報はなし"
+              "code": "12",
+              "status": "発表"
+            },
+            {
+              "code": "14",
+              "status": "発表"
+            },
+            {
+              "code": "26",
+              "status": "発表"
             }
           ]
         },
@@ -379,11 +447,15 @@
           "warnings": [
             {
               "code": "12",
-              "status": "解除"
+              "status": "発表"
+            },
+            {
+              "code": "14",
+              "status": "発表"
             },
             {
               "code": "26",
-              "status": "解除"
+              "status": "発表"
             }
           ]
         }
