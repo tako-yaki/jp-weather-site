@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-27T09:48:00+09:00",
-  "headlineText": "北部では、落雷や電線等への着雪に注意してください。",
+  "reportDatetime": "2026-12-27T15:43:00+09:00",
+  "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
       "areas": [
@@ -29,24 +29,24 @@
               "status": "解除"
             },
             {
-              "code": "12",
-              "status": "継続"
-            },
-            {
               "code": "13",
-              "status": "継続"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "警報から注意報"
+              "status": "継続"
+            },
+            {
+              "code": "12",
+              "status": "解除"
             },
             {
               "code": "14",
-              "status": "継続"
+              "status": "解除"
             },
             {
               "code": "26",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }
@@ -80,11 +80,11 @@
             },
             {
               "code": "13",
-              "status": "継続"
+              "status": "解除"
             },
             {
               "code": "14",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -100,20 +100,16 @@
               "status": "解除"
             },
             {
-              "code": "12",
+              "code": "13",
               "status": "解除"
             },
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
               "code": "16",
-              "status": "警報から注意報"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -125,16 +121,12 @@
               "status": "解除"
             },
             {
-              "code": "12",
+              "code": "13",
               "status": "解除"
             },
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
               "code": "14",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -159,24 +151,24 @@
               "status": "解除"
             },
             {
-              "code": "12",
-              "status": "継続"
-            },
-            {
               "code": "13",
-              "status": "継続"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "警報から注意報"
+              "status": "継続"
+            },
+            {
+              "code": "12",
+              "status": "解除"
             },
             {
               "code": "14",
-              "status": "継続"
+              "status": "解除"
             },
             {
               "code": "26",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -244,24 +236,24 @@
               "status": "解除"
             },
             {
-              "code": "12",
-              "status": "継続"
-            },
-            {
               "code": "13",
-              "status": "継続"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "警報から注意報"
+              "status": "継続"
+            },
+            {
+              "code": "12",
+              "status": "解除"
             },
             {
               "code": "14",
-              "status": "継続"
+              "status": "解除"
             },
             {
               "code": "26",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -365,24 +357,24 @@
               "status": "解除"
             },
             {
-              "code": "12",
-              "status": "継続"
-            },
-            {
               "code": "13",
-              "status": "継続"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "警報から注意報"
+              "status": "継続"
+            },
+            {
+              "code": "12",
+              "status": "解除"
             },
             {
               "code": "14",
-              "status": "継続"
+              "status": "解除"
             },
             {
               "code": "26",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -398,20 +390,20 @@
               "status": "解除"
             },
             {
-              "code": "12",
-              "status": "継続"
+              "code": "13",
+              "status": "解除"
             },
             {
-              "code": "13",
-              "status": "継続"
+              "code": "12",
+              "status": "解除"
             },
             {
               "code": "14",
-              "status": "継続"
+              "status": "解除"
             },
             {
               "code": "26",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }
