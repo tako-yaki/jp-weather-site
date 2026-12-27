@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-27T02:34:00+09:00",
-  "headlineText": "徳島県では、大雪に注意してください。",
+  "reportDatetime": "2026-12-27T10:42:00+09:00",
+  "headlineText": "北部では、電線等への着雪に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -12,23 +12,23 @@
               "status": "解除"
             },
             {
-              "code": "14",
+              "code": "12",
               "status": "継続"
-            },
-            {
-              "code": "26",
-              "status": "発表"
             },
             {
               "code": "13",
-              "status": "継続"
+              "status": "解除"
             },
             {
               "code": "15",
-              "status": "継続"
+              "status": "解除"
             },
             {
-              "code": "12",
+              "code": "14",
+              "status": "解除"
+            },
+            {
+              "code": "26",
               "status": "継続"
             }
           ]
@@ -49,20 +49,20 @@
               "status": "解除"
             },
             {
-              "code": "14",
+              "code": "12",
               "status": "継続"
             },
             {
               "code": "13",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "15",
-              "status": "継続"
+              "status": "解除"
             },
             {
-              "code": "12",
-              "status": "発表"
+              "code": "14",
+              "status": "解除"
             }
           ]
         }
@@ -74,12 +74,12 @@
           "code": "3620100",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -87,12 +87,12 @@
           "code": "3620200",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -100,12 +100,12 @@
           "code": "3620300",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -121,12 +121,12 @@
               "status": "解除"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -134,12 +134,16 @@
           "code": "3620500",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
+              "code": "12",
+              "status": "発表"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "13",
+              "status": "解除"
+            },
+            {
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -151,12 +155,16 @@
               "status": "解除"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "12",
+              "status": "発表"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "13",
+              "status": "解除"
+            },
+            {
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -168,12 +176,16 @@
               "status": "解除"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "12",
+              "status": "発表"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "13",
+              "status": "解除"
+            },
+            {
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -181,20 +193,16 @@
           "code": "3620702",
           "warnings": [
             {
-              "code": "14",
+              "code": "12",
               "status": "継続"
             },
             {
               "code": "13",
-              "status": "発表"
-            },
-            {
-              "code": "15",
               "status": "解除"
             },
             {
-              "code": "12",
-              "status": "発表"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -206,19 +214,19 @@
               "status": "解除"
             },
             {
-              "code": "14",
+              "code": "12",
               "status": "継続"
-            },
-            {
-              "code": "26",
-              "status": "発表"
             },
             {
               "code": "13",
-              "status": "継続"
+              "status": "解除"
             },
             {
-              "code": "12",
+              "code": "14",
+              "status": "解除"
+            },
+            {
+              "code": "26",
               "status": "継続"
             }
           ]
@@ -227,15 +235,11 @@
           "code": "3630100",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
-            },
-            {
               "code": "13",
-              "status": "発表"
+              "status": "解除"
             },
             {
-              "code": "15",
+              "code": "14",
               "status": "解除"
             }
           ]
@@ -244,15 +248,11 @@
           "code": "3630200",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
-            },
-            {
               "code": "13",
-              "status": "発表"
+              "status": "解除"
             },
             {
-              "code": "15",
+              "code": "14",
               "status": "解除"
             }
           ]
@@ -261,15 +261,11 @@
           "code": "3632100",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
-            },
-            {
               "code": "13",
-              "status": "発表"
+              "status": "解除"
             },
             {
-              "code": "15",
+              "code": "14",
               "status": "解除"
             }
           ]
@@ -278,12 +274,12 @@
           "code": "3634100",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
+              "code": "13",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -291,15 +287,11 @@
           "code": "3634200",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
-            },
-            {
               "code": "13",
-              "status": "発表"
+              "status": "解除"
             },
             {
-              "code": "15",
+              "code": "14",
               "status": "解除"
             }
           ]
@@ -308,20 +300,16 @@
           "code": "3636800",
           "warnings": [
             {
-              "code": "14",
+              "code": "12",
               "status": "継続"
             },
             {
               "code": "13",
-              "status": "発表"
-            },
-            {
-              "code": "15",
               "status": "解除"
             },
             {
-              "code": "12",
-              "status": "発表"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -337,12 +325,12 @@
               "status": "解除"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -358,12 +346,12 @@
               "status": "解除"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -379,12 +367,12 @@
               "status": "解除"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -392,12 +380,12 @@
           "code": "3640100",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -405,12 +393,12 @@
           "code": "3640200",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -418,12 +406,12 @@
           "code": "3640300",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -431,12 +419,12 @@
           "code": "3640400",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
+              "code": "15",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -444,12 +432,12 @@
           "code": "3640500",
           "warnings": [
             {
-              "code": "14",
-              "status": "継続"
+              "code": "13",
+              "status": "解除"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -461,12 +449,16 @@
               "status": "解除"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "12",
+              "status": "発表"
             },
             {
-              "code": "15",
-              "status": "継続"
+              "code": "13",
+              "status": "解除"
+            },
+            {
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -474,20 +466,16 @@
           "code": "3646802",
           "warnings": [
             {
-              "code": "14",
+              "code": "12",
               "status": "継続"
             },
             {
               "code": "13",
-              "status": "発表"
-            },
-            {
-              "code": "15",
               "status": "解除"
             },
             {
-              "code": "12",
-              "status": "発表"
+              "code": "14",
+              "status": "解除"
             }
           ]
         },
@@ -499,19 +487,19 @@
               "status": "解除"
             },
             {
-              "code": "14",
+              "code": "12",
               "status": "継続"
-            },
-            {
-              "code": "26",
-              "status": "発表"
             },
             {
               "code": "13",
-              "status": "継続"
+              "status": "解除"
             },
             {
-              "code": "12",
+              "code": "14",
+              "status": "解除"
+            },
+            {
+              "code": "26",
               "status": "継続"
             }
           ]
