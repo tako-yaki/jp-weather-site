@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-28T10:03:00+09:00",
-  "headlineText": "東京都では、高波に注意してください。",
+  "reportDatetime": "2026-12-28T17:06:00+09:00",
+  "headlineText": "伊豆諸島北部、伊豆諸島南部では、高波に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -13,11 +13,11 @@
             },
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -63,8 +63,7 @@
           "code": "130040",
           "warnings": [
             {
-              "code": "16",
-              "status": "継続"
+              "status": "発表警報・注意報はなし"
             }
           ]
         }
@@ -85,11 +84,11 @@
           "warnings": [
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -98,11 +97,11 @@
           "warnings": [
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -143,11 +142,11 @@
           "warnings": [
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -156,11 +155,11 @@
           "warnings": [
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -177,11 +176,11 @@
           "warnings": [
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -278,11 +277,11 @@
           "warnings": [
             {
               "code": "15",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "16",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -680,8 +679,7 @@
           "code": "1342100",
           "warnings": [
             {
-              "code": "16",
-              "status": "継続"
+              "status": "発表警報・注意報はなし"
             }
           ]
         }
