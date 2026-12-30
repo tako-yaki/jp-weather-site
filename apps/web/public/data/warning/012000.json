@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-30T10:12:00+09:00",
-  "headlineText": "上川、留萌地方では、なだれに注意してください。",
+  "reportDatetime": "2026-12-30T18:19:00+09:00",
+  "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
       "areas": [
@@ -37,16 +37,16 @@
               "status": "発表"
             },
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
               "code": "14",
               "status": "解除"
             },
             {
               "code": "22",
               "status": "継続"
+            },
+            {
+              "code": "13",
+              "status": "解除"
             }
           ]
         }
@@ -71,16 +71,16 @@
               "status": "発表"
             },
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
               "code": "14",
               "status": "解除"
             },
             {
               "code": "22",
               "status": "継続"
+            },
+            {
+              "code": "13",
+              "status": "解除"
             }
           ]
         },
@@ -366,11 +366,11 @@
               "status": "発表"
             },
             {
-              "code": "13",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             },
             {
-              "code": "14",
+              "code": "13",
               "status": "解除"
             }
           ]
@@ -383,16 +383,16 @@
               "status": "発表"
             },
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
               "code": "14",
               "status": "解除"
             },
             {
               "code": "22",
               "status": "継続"
+            },
+            {
+              "code": "13",
+              "status": "解除"
             }
           ]
         },
@@ -408,11 +408,11 @@
               "status": "発表"
             },
             {
-              "code": "13",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             },
             {
-              "code": "14",
+              "code": "13",
               "status": "解除"
             }
           ]
@@ -425,11 +425,11 @@
               "status": "発表"
             },
             {
-              "code": "13",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             },
             {
-              "code": "14",
+              "code": "13",
               "status": "解除"
             }
           ]
@@ -442,11 +442,11 @@
               "status": "発表"
             },
             {
-              "code": "13",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             },
             {
-              "code": "14",
+              "code": "13",
               "status": "解除"
             }
           ]
@@ -459,11 +459,11 @@
               "status": "発表"
             },
             {
-              "code": "13",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             },
             {
-              "code": "14",
+              "code": "13",
               "status": "解除"
             }
           ]
@@ -476,11 +476,11 @@
               "status": "発表"
             },
             {
-              "code": "13",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             },
             {
-              "code": "14",
+              "code": "13",
               "status": "解除"
             }
           ]
@@ -493,11 +493,11 @@
               "status": "発表"
             },
             {
-              "code": "13",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             },
             {
-              "code": "14",
+              "code": "13",
               "status": "解除"
             }
           ]
