@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-30T15:41:00+09:00",
-  "headlineText": "宗谷地方では、なだれや低温、着氷に注意してください。",
+  "reportDatetime": "2026-12-31T07:22:00+09:00",
+  "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
       "areas": [
@@ -20,24 +20,16 @@
               "status": "解除"
             },
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
               "code": "16",
               "status": "解除"
             },
             {
-              "code": "22",
-              "status": "継続"
-            },
-            {
-              "code": "23",
+              "code": "13",
               "status": "発表"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }
@@ -53,24 +45,16 @@
               "status": "解除"
             },
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
               "code": "16",
               "status": "解除"
             },
             {
-              "code": "22",
-              "status": "継続"
-            },
-            {
-              "code": "23",
+              "code": "13",
               "status": "発表"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -87,19 +71,11 @@
             },
             {
               "code": "13",
-              "status": "継続"
-            },
-            {
-              "code": "22",
-              "status": "継続"
-            },
-            {
-              "code": "23",
               "status": "発表"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -108,15 +84,11 @@
           "warnings": [
             {
               "code": "13",
-              "status": "解除"
-            },
-            {
-              "code": "23",
               "status": "発表"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -124,8 +96,7 @@
           "code": "0151300",
           "warnings": [
             {
-              "code": "23",
-              "status": "発表"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -134,15 +105,11 @@
           "warnings": [
             {
               "code": "13",
-              "status": "解除"
-            },
-            {
-              "code": "23",
               "status": "発表"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -162,19 +129,11 @@
               "status": "解除"
             },
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
               "code": "16",
               "status": "解除"
             },
             {
-              "code": "22",
-              "status": "継続"
-            },
-            {
-              "code": "23",
+              "code": "13",
               "status": "発表"
             }
           ]
@@ -183,12 +142,12 @@
           "code": "0151700",
           "warnings": [
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
               "code": "16",
               "status": "解除"
+            },
+            {
+              "code": "13",
+              "status": "発表"
             }
           ]
         },
@@ -196,12 +155,12 @@
           "code": "0151800",
           "warnings": [
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
               "code": "16",
               "status": "解除"
+            },
+            {
+              "code": "13",
+              "status": "発表"
             }
           ]
         },
@@ -209,12 +168,12 @@
           "code": "0151900",
           "warnings": [
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
               "code": "16",
               "status": "解除"
+            },
+            {
+              "code": "13",
+              "status": "発表"
             }
           ]
         },
@@ -230,19 +189,11 @@
               "status": "解除"
             },
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
               "code": "16",
               "status": "解除"
             },
             {
-              "code": "22",
-              "status": "継続"
-            },
-            {
-              "code": "23",
+              "code": "13",
               "status": "発表"
             }
           ]

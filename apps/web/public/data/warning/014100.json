@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-30T15:36:00+09:00",
-  "headlineText": "根室、釧路地方では、低温や着氷に注意してください。",
+  "reportDatetime": "2026-12-31T07:13:00+09:00",
+  "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
       "areas": [
@@ -20,20 +20,16 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
               "code": "15",
-              "status": "継続"
+              "status": "解除"
             },
             {
-              "code": "23",
-              "status": "発表"
+              "code": "16",
+              "status": "解除"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -50,15 +46,11 @@
             },
             {
               "code": "15",
-              "status": "継続"
-            },
-            {
-              "code": "23",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }
@@ -71,15 +63,11 @@
           "warnings": [
             {
               "code": "15",
-              "status": "継続"
-            },
-            {
-              "code": "23",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -87,8 +75,7 @@
           "code": "0120602",
           "warnings": [
             {
-              "code": "23",
-              "status": "発表"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -97,15 +84,11 @@
           "warnings": [
             {
               "code": "15",
-              "status": "継続"
-            },
-            {
-              "code": "23",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -122,15 +105,11 @@
             },
             {
               "code": "15",
-              "status": "継続"
-            },
-            {
-              "code": "23",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -143,15 +122,11 @@
             },
             {
               "code": "15",
-              "status": "継続"
-            },
-            {
-              "code": "23",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -164,15 +139,11 @@
             },
             {
               "code": "15",
-              "status": "継続"
-            },
-            {
-              "code": "23",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -185,15 +156,11 @@
             },
             {
               "code": "15",
-              "status": "継続"
-            },
-            {
-              "code": "23",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -201,8 +168,7 @@
           "code": "0166400",
           "warnings": [
             {
-              "code": "23",
-              "status": "発表"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -210,8 +176,7 @@
           "code": "0166500",
           "warnings": [
             {
-              "code": "23",
-              "status": "発表"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -219,8 +184,7 @@
           "code": "0166700",
           "warnings": [
             {
-              "code": "23",
-              "status": "発表"
+              "status": "発表警報・注意報はなし"
             }
           ]
         },
@@ -233,15 +197,11 @@
             },
             {
               "code": "15",
-              "status": "継続"
-            },
-            {
-              "code": "23",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -258,15 +218,11 @@
             },
             {
               "code": "15",
-              "status": "継続"
-            },
-            {
-              "code": "23",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -279,11 +235,7 @@
             },
             {
               "code": "15",
-              "status": "継続"
-            },
-            {
-              "code": "23",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -296,15 +248,11 @@
             },
             {
               "code": "15",
-              "status": "継続"
-            },
-            {
-              "code": "23",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         },
@@ -316,20 +264,16 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "発表"
-            },
-            {
               "code": "15",
-              "status": "継続"
+              "status": "解除"
             },
             {
-              "code": "23",
-              "status": "発表"
+              "code": "16",
+              "status": "解除"
             },
             {
               "code": "25",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }

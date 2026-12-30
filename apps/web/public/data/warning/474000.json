@@ -1,5 +1,5 @@
 {
-  "reportDatetime": "2026-12-30T15:39:00+09:00",
+  "reportDatetime": "2026-12-30T21:14:00+09:00",
   "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
@@ -24,11 +24,11 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             },
             {
-              "code": "14",
+              "code": "16",
               "status": "解除"
             }
           ]
@@ -36,10 +36,6 @@
         {
           "code": "474020",
           "warnings": [
-            {
-              "code": "16",
-              "status": "解除"
-            },
             {
               "code": "14",
               "status": "解除"
@@ -62,11 +58,11 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             },
             {
-              "code": "14",
+              "code": "16",
               "status": "解除"
             }
           ]
@@ -87,11 +83,11 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "継続"
+              "code": "14",
+              "status": "解除"
             },
             {
-              "code": "14",
+              "code": "16",
               "status": "解除"
             }
           ]
@@ -99,10 +95,6 @@
         {
           "code": "4738200",
           "warnings": [
-            {
-              "code": "16",
-              "status": "解除"
-            },
             {
               "code": "14",
               "status": "解除"
