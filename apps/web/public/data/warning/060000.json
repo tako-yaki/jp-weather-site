@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-31T19:13:00+09:00",
-  "headlineText": "山形県では、急な強い雨や落雷に注意してください。村山、置賜、最上では、濃霧による視程障害に注意してください。",
+  "reportDatetime": "2027-01-01T03:53:00+09:00",
+  "headlineText": "庄内では、高波に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -46,16 +46,16 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "解除"
+              "code": "14",
+              "status": "継続"
             },
             {
               "code": "13",
-              "status": "発表"
+              "status": "継続"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "16",
+              "status": "発表"
             }
           ]
         },
@@ -114,16 +114,16 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "解除"
+              "code": "14",
+              "status": "継続"
             },
             {
               "code": "13",
-              "status": "発表"
+              "status": "継続"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "16",
+              "status": "発表"
             }
           ]
         },
@@ -143,16 +143,16 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "解除"
+              "code": "14",
+              "status": "継続"
             },
             {
               "code": "13",
-              "status": "発表"
+              "status": "継続"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "16",
+              "status": "発表"
             }
           ]
         },
@@ -534,6 +534,10 @@
             {
               "code": "14",
               "status": "継続"
+            },
+            {
+              "code": "13",
+              "status": "発表"
             }
           ]
         },
@@ -547,6 +551,10 @@
             {
               "code": "14",
               "status": "継続"
+            },
+            {
+              "code": "13",
+              "status": "発表"
             }
           ]
         },
@@ -558,16 +566,16 @@
               "status": "解除"
             },
             {
-              "code": "16",
-              "status": "解除"
+              "code": "14",
+              "status": "継続"
             },
             {
               "code": "13",
-              "status": "発表"
+              "status": "継続"
             },
             {
-              "code": "14",
-              "status": "継続"
+              "code": "16",
+              "status": "発表"
             }
           ]
         }

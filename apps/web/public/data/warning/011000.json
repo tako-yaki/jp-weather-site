@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2026-12-31T16:18:00+09:00",
-  "headlineText": "宗谷地方では、電線等への着雪に注意してください。",
+  "reportDatetime": "2027-01-01T01:09:00+09:00",
+  "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
       "areas": [
@@ -24,12 +24,12 @@
               "status": "解除"
             },
             {
-              "code": "13",
+              "code": "26",
               "status": "発表"
             },
             {
-              "code": "26",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             }
           ]
         }
@@ -49,12 +49,12 @@
               "status": "解除"
             },
             {
-              "code": "13",
+              "code": "26",
               "status": "発表"
             },
             {
-              "code": "26",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             }
           ]
         },
@@ -70,12 +70,12 @@
               "status": "解除"
             },
             {
-              "code": "13",
+              "code": "26",
               "status": "発表"
             },
             {
-              "code": "26",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             }
           ]
         },
@@ -83,12 +83,12 @@
           "code": "0151200",
           "warnings": [
             {
-              "code": "13",
+              "code": "26",
               "status": "発表"
             },
             {
-              "code": "26",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             }
           ]
         },
@@ -105,12 +105,12 @@
           "code": "0151400",
           "warnings": [
             {
-              "code": "13",
+              "code": "26",
               "status": "発表"
             },
             {
-              "code": "26",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             }
           ]
         },
@@ -134,12 +134,12 @@
               "status": "解除"
             },
             {
-              "code": "13",
+              "code": "26",
               "status": "発表"
             },
             {
-              "code": "26",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             }
           ]
         },
@@ -151,12 +151,12 @@
               "status": "解除"
             },
             {
-              "code": "13",
+              "code": "26",
               "status": "発表"
             },
             {
-              "code": "26",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             }
           ]
         },
@@ -168,12 +168,12 @@
               "status": "解除"
             },
             {
-              "code": "13",
+              "code": "26",
               "status": "発表"
             },
             {
-              "code": "26",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             }
           ]
         },
@@ -185,12 +185,12 @@
               "status": "解除"
             },
             {
-              "code": "13",
+              "code": "26",
               "status": "発表"
             },
             {
-              "code": "26",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             }
           ]
         },
@@ -210,12 +210,12 @@
               "status": "解除"
             },
             {
-              "code": "13",
+              "code": "26",
               "status": "発表"
             },
             {
-              "code": "26",
-              "status": "発表"
+              "code": "13",
+              "status": "解除"
             }
           ]
         }
