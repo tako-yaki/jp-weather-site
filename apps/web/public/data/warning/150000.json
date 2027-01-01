@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2027-01-01T20:36:00+09:00",
-  "headlineText": "注意報を解除します。",
+  "reportDatetime": "2027-01-02T04:51:00+09:00",
+  "headlineText": "新潟県では、竜巻などの激しい突風や落雷に注意してください。下越、中越、上越では、なだれや電線等への着雪に注意してください。",
   "areaTypes": [
     {
       "areas": [
@@ -8,16 +8,16 @@
           "code": "150010",
           "warnings": [
             {
-              "code": "07",
-              "status": "発表"
+              "code": "13",
+              "status": "継続"
             },
             {
-              "code": "02",
+              "code": "07",
               "status": "継続"
             },
             {
               "code": "12",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
@@ -25,11 +25,11 @@
             },
             {
               "code": "22",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "26",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         },
@@ -41,12 +41,16 @@
               "status": "解除"
             },
             {
-              "code": "07",
-              "status": "発表"
+              "code": "29",
+              "status": "解除"
             },
             {
               "code": "13",
               "status": "継続"
+            },
+            {
+              "code": "16",
+              "status": "警報から注意報"
             },
             {
               "code": "12",
@@ -63,10 +67,6 @@
             {
               "code": "26",
               "status": "継続"
-            },
-            {
-              "code": "29",
-              "status": "解除"
             }
           ]
         },
@@ -74,12 +74,16 @@
           "code": "150030",
           "warnings": [
             {
-              "code": "07",
-              "status": "発表"
+              "code": "29",
+              "status": "解除"
             },
             {
               "code": "13",
               "status": "継続"
+            },
+            {
+              "code": "16",
+              "status": "警報から注意報"
             },
             {
               "code": "12",
@@ -96,10 +100,6 @@
             {
               "code": "26",
               "status": "継続"
-            },
-            {
-              "code": "29",
-              "status": "解除"
             }
           ]
         },
@@ -107,11 +107,11 @@
           "code": "150040",
           "warnings": [
             {
-              "code": "07",
-              "status": "発表"
+              "code": "13",
+              "status": "継続"
             },
             {
-              "code": "02",
+              "code": "07",
               "status": "継続"
             },
             {
@@ -128,12 +128,12 @@
           "code": "1510000",
           "warnings": [
             {
-              "code": "07",
-              "status": "発表"
+              "code": "13",
+              "status": "継続"
             },
             {
-              "code": "02",
-              "status": "継続"
+              "code": "16",
+              "status": "警報から注意報"
             },
             {
               "code": "14",
@@ -145,12 +145,16 @@
           "code": "1520200",
           "warnings": [
             {
-              "code": "07",
-              "status": "発表"
+              "code": "29",
+              "status": "解除"
             },
             {
               "code": "13",
               "status": "継続"
+            },
+            {
+              "code": "16",
+              "status": "警報から注意報"
             },
             {
               "code": "12",
@@ -167,20 +171,12 @@
             {
               "code": "26",
               "status": "継続"
-            },
-            {
-              "code": "29",
-              "status": "解除"
             }
           ]
         },
         {
           "code": "1520400",
           "warnings": [
-            {
-              "code": "13",
-              "status": "継続"
-            },
             {
               "code": "12",
               "status": "継続"
@@ -203,12 +199,16 @@
           "code": "1520500",
           "warnings": [
             {
-              "code": "07",
-              "status": "発表"
+              "code": "29",
+              "status": "解除"
             },
             {
               "code": "13",
               "status": "継続"
+            },
+            {
+              "code": "16",
+              "status": "警報から注意報"
             },
             {
               "code": "12",
@@ -225,10 +225,6 @@
             {
               "code": "26",
               "status": "継続"
-            },
-            {
-              "code": "29",
-              "status": "解除"
             }
           ]
         },
@@ -236,16 +232,16 @@
           "code": "1520600",
           "warnings": [
             {
-              "code": "07",
-              "status": "発表"
-            },
-            {
-              "code": "02",
+              "code": "13",
               "status": "継続"
             },
             {
+              "code": "16",
+              "status": "警報から注意報"
+            },
+            {
               "code": "12",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
@@ -253,11 +249,11 @@
             },
             {
               "code": "22",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "26",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         },
@@ -289,10 +285,6 @@
         {
           "code": "1520900",
           "warnings": [
-            {
-              "code": "13",
-              "status": "発表"
-            },
             {
               "code": "12",
               "status": "継続"
@@ -336,27 +328,6 @@
           "code": "1521100",
           "warnings": [
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
-              "code": "14",
-              "status": "継続"
-            }
-          ]
-        },
-        {
-          "code": "1521200",
-          "warnings": [
-            {
-              "code": "07",
-              "status": "発表"
-            },
-            {
-              "code": "02",
-              "status": "継続"
-            },
-            {
               "code": "12",
               "status": "発表"
             },
@@ -365,12 +336,37 @@
               "status": "継続"
             },
             {
-              "code": "22",
+              "code": "26",
               "status": "発表"
+            }
+          ]
+        },
+        {
+          "code": "1521200",
+          "warnings": [
+            {
+              "code": "13",
+              "status": "継続"
+            },
+            {
+              "code": "07",
+              "status": "継続"
+            },
+            {
+              "code": "12",
+              "status": "解除"
+            },
+            {
+              "code": "14",
+              "status": "継続"
+            },
+            {
+              "code": "22",
+              "status": "継続"
             },
             {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -378,7 +374,7 @@
           "code": "1521300",
           "warnings": [
             {
-              "code": "02",
+              "code": "13",
               "status": "継続"
             },
             {
@@ -391,12 +387,12 @@
           "code": "1521600",
           "warnings": [
             {
-              "code": "07",
-              "status": "発表"
-            },
-            {
               "code": "13",
               "status": "継続"
+            },
+            {
+              "code": "16",
+              "status": "警報から注意報"
             },
             {
               "code": "12",
@@ -441,12 +437,8 @@
           "code": "1521800",
           "warnings": [
             {
-              "code": "13",
-              "status": "発表"
-            },
-            {
               "code": "12",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
@@ -454,11 +446,11 @@
             },
             {
               "code": "22",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "26",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         },
@@ -466,12 +458,16 @@
           "code": "1522200",
           "warnings": [
             {
-              "code": "07",
-              "status": "発表"
+              "code": "29",
+              "status": "解除"
             },
             {
               "code": "13",
               "status": "継続"
+            },
+            {
+              "code": "16",
+              "status": "警報から注意報"
             },
             {
               "code": "12",
@@ -488,10 +484,6 @@
             {
               "code": "26",
               "status": "継続"
-            },
-            {
-              "code": "29",
-              "status": "解除"
             }
           ]
         },
@@ -499,12 +491,8 @@
           "code": "1522300",
           "warnings": [
             {
-              "code": "13",
-              "status": "発表"
-            },
-            {
               "code": "12",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
@@ -512,7 +500,7 @@
             },
             {
               "code": "26",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         },
@@ -520,11 +508,11 @@
           "code": "1522400",
           "warnings": [
             {
-              "code": "07",
-              "status": "発表"
+              "code": "13",
+              "status": "継続"
             },
             {
-              "code": "02",
+              "code": "07",
               "status": "継続"
             },
             {
@@ -579,16 +567,16 @@
           "code": "1522700",
           "warnings": [
             {
-              "code": "07",
-              "status": "発表"
-            },
-            {
-              "code": "02",
+              "code": "13",
               "status": "継続"
             },
             {
+              "code": "16",
+              "status": "警報から注意報"
+            },
+            {
               "code": "12",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
@@ -596,11 +584,11 @@
             },
             {
               "code": "22",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "26",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         },
@@ -608,12 +596,12 @@
           "code": "1530700",
           "warnings": [
             {
-              "code": "07",
-              "status": "発表"
+              "code": "13",
+              "status": "継続"
             },
             {
-              "code": "02",
-              "status": "継続"
+              "code": "16",
+              "status": "警報から注意報"
             },
             {
               "code": "14",
@@ -625,7 +613,7 @@
           "code": "1534200",
           "warnings": [
             {
-              "code": "02",
+              "code": "13",
               "status": "継続"
             },
             {
@@ -638,18 +626,55 @@
           "code": "1536100",
           "warnings": [
             {
-              "code": "13",
+              "code": "12",
               "status": "発表"
             },
             {
               "code": "14",
               "status": "継続"
+            },
+            {
+              "code": "26",
+              "status": "発表"
             }
           ]
         },
         {
           "code": "1538500",
           "warnings": [
+            {
+              "code": "12",
+              "status": "継続"
+            },
+            {
+              "code": "14",
+              "status": "継続"
+            },
+            {
+              "code": "22",
+              "status": "継続"
+            },
+            {
+              "code": "26",
+              "status": "継続"
+            }
+          ]
+        },
+        {
+          "code": "1540500",
+          "warnings": [
+            {
+              "code": "29",
+              "status": "解除"
+            },
+            {
+              "code": "13",
+              "status": "継続"
+            },
+            {
+              "code": "16",
+              "status": "警報から注意報"
+            },
             {
               "code": "12",
               "status": "発表"
@@ -659,33 +684,8 @@
               "status": "継続"
             },
             {
-              "code": "22",
-              "status": "発表"
-            },
-            {
               "code": "26",
               "status": "発表"
-            }
-          ]
-        },
-        {
-          "code": "1540500",
-          "warnings": [
-            {
-              "code": "07",
-              "status": "発表"
-            },
-            {
-              "code": "13",
-              "status": "継続"
-            },
-            {
-              "code": "14",
-              "status": "継続"
-            },
-            {
-              "code": "29",
-              "status": "解除"
             }
           ]
         },
@@ -735,22 +735,9 @@
           "code": "1550400",
           "warnings": [
             {
-              "code": "13",
-              "status": "継続"
-            },
-            {
-              "code": "14",
-              "status": "継続"
-            },
-            {
               "code": "29",
               "status": "解除"
-            }
-          ]
-        },
-        {
-          "code": "1558100",
-          "warnings": [
+            },
             {
               "code": "12",
               "status": "発表"
@@ -760,12 +747,29 @@
               "status": "継続"
             },
             {
-              "code": "22",
+              "code": "26",
               "status": "発表"
+            }
+          ]
+        },
+        {
+          "code": "1558100",
+          "warnings": [
+            {
+              "code": "12",
+              "status": "解除"
+            },
+            {
+              "code": "14",
+              "status": "継続"
+            },
+            {
+              "code": "22",
+              "status": "継続"
             },
             {
               "code": "26",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -773,11 +777,11 @@
           "code": "1558600",
           "warnings": [
             {
-              "code": "07",
-              "status": "発表"
+              "code": "13",
+              "status": "継続"
             },
             {
-              "code": "02",
+              "code": "07",
               "status": "継続"
             },
             {
