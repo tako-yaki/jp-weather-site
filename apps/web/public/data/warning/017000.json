@@ -1,6 +1,6 @@
 {
-  "reportDatetime": "2027-01-01T15:23:00+09:00",
-  "headlineText": "渡島、檜山地方では、落雷に注意してください。",
+  "reportDatetime": "2027-01-02T10:22:00+09:00",
+  "headlineText": "注意報を解除します。",
   "areaTypes": [
     {
       "areas": [
@@ -17,15 +17,15 @@
             },
             {
               "code": "02",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "07",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -42,11 +42,11 @@
             },
             {
               "code": "07",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         }
@@ -71,7 +71,7 @@
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -92,7 +92,7 @@
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -101,15 +101,15 @@
           "warnings": [
             {
               "code": "02",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "07",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -118,7 +118,7 @@
           "warnings": [
             {
               "code": "02",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "16",
@@ -126,7 +126,7 @@
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -135,7 +135,7 @@
           "warnings": [
             {
               "code": "02",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "16",
@@ -143,7 +143,7 @@
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -152,7 +152,7 @@
           "warnings": [
             {
               "code": "02",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "16",
@@ -160,7 +160,7 @@
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -173,11 +173,11 @@
             },
             {
               "code": "13",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -198,7 +198,7 @@
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -219,7 +219,7 @@
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -232,7 +232,7 @@
             },
             {
               "code": "13",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "16",
@@ -240,7 +240,7 @@
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -249,15 +249,15 @@
           "warnings": [
             {
               "code": "02",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "07",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -266,7 +266,7 @@
           "warnings": [
             {
               "code": "13",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "16",
@@ -274,7 +274,7 @@
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -283,15 +283,15 @@
           "warnings": [
             {
               "code": "02",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "07",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -304,15 +304,15 @@
             },
             {
               "code": "02",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "07",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -321,11 +321,11 @@
           "warnings": [
             {
               "code": "02",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -334,15 +334,15 @@
           "warnings": [
             {
               "code": "02",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "07",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -355,11 +355,11 @@
             },
             {
               "code": "07",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -368,11 +368,11 @@
           "warnings": [
             {
               "code": "02",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         },
@@ -381,15 +381,15 @@
           "warnings": [
             {
               "code": "02",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "07",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
-              "status": "発表"
+              "status": "解除"
             }
           ]
         }
