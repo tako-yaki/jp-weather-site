@@ -1,5 +1,5 @@
 {
-  "reportDatetime": "2027-01-02T09:47:00+09:00",
+  "reportDatetime": "2027-01-02T13:12:00+09:00",
   "headlineText": "北部では、落雷やなだれ、電線等への着雪に注意してください。",
   "areaTypes": [
     {
@@ -30,7 +30,7 @@
             },
             {
               "code": "12",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
@@ -38,11 +38,11 @@
             },
             {
               "code": "22",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "26",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         }
@@ -150,7 +150,7 @@
           "warnings": [
             {
               "code": "12",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "14",
@@ -158,11 +158,11 @@
             },
             {
               "code": "22",
-              "status": "発表"
+              "status": "継続"
             },
             {
               "code": "26",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         },
@@ -209,8 +209,20 @@
               "status": "解除"
             },
             {
+              "code": "12",
+              "status": "発表"
+            },
+            {
               "code": "14",
               "status": "継続"
+            },
+            {
+              "code": "22",
+              "status": "発表"
+            },
+            {
+              "code": "26",
+              "status": "発表"
             }
           ]
         },
@@ -276,8 +288,20 @@
           "code": "3358600",
           "warnings": [
             {
+              "code": "12",
+              "status": "発表"
+            },
+            {
               "code": "14",
               "status": "継続"
+            },
+            {
+              "code": "22",
+              "status": "発表"
+            },
+            {
+              "code": "26",
+              "status": "発表"
             }
           ]
         },
